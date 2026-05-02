@@ -28,6 +28,15 @@ CareerPilot AI is the intelligent career assistant for students and freshers. Th
    ```
    The API will be available at `http://localhost:8000`. You can access the auto-generated Swagger UI at `http://localhost:8000/docs`.
 
+## Sourcing Jobs (Web Scraping)
+
+The AI Matching Engine expects an array of jobs to compare the resume against.
+Included in this repository is `job_scraper.py`, a demonstration of how to scrape static web pages (like company career portals) using `BeautifulSoup`.
+
+**Note on Scraping Major Job Boards:**
+Attempting to scrape major platforms (LinkedIn, Indeed, Naukri) using simple HTTP requests (`requests`, `BeautifulSoup`) will almost always fail due to advanced anti-bot protections (CAPTCHAs, IP blocking, Cloudflare).
+For reliable data from those platforms, it is strongly recommended to use a dedicated Job API (like SerpApi) or free-tier aggregators (like Jooble or Adzuna).
+
 ## API Usage
 
 ### `POST /analyze-resume`

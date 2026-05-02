@@ -6,3 +6,6 @@ python-docx
 groq
 pydantic
 python-dotenv
+beautifulsoup4
+requests
+selenium
